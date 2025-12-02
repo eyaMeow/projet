@@ -1,0 +1,19 @@
+{
+  "name": "medical-crm",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18",
+    "react-dom": "18",
+    "mongoose": "^8.5.0",
+    "bcryptjs": "^2.4.3",
+    "next-auth": "^4.24.7"
+  }
+}
